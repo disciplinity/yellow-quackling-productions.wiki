@@ -10,45 +10,45 @@
 - Veronika
 
 1.1. Create buttons with graphical editors <br>
-1.2. Create main menu class and set up the buttons
-1.3. Make the buttons functional
+1.2. Create main menu class and set up the buttons <br>
+1.3. Make the buttons functional<br>
 
 - Artur
 
-2.1. Make several buttons to choose different character setups for the battle
-2.2. Send through the Network opponent's setup
-2.3. Create virtual rooms for each player pair
+2.1. Make several buttons to choose different character setups for the battle<br>
+2.2. Send through the Network opponent's setup<br>
+2.3. Create virtual rooms for each player pair<br>
 
 - Jaroslav
 
-3.1. Draw my and opponent predefined setup on the battle screen
-3.2. Draw the UI bar 
+3.1. Draw my and opponent predefined setup on the battle screen<br>
+3.2. Draw the UI bar <br>
 
-4.1. Add click-listeners to the characters on the screen, displaying stats (for both) and skills (only for friendly characters) 
+4.1. Add click-listeners to the characters on the screen, displaying stats (for both) and skills (only for friendly characters) <br>
 
 - Artur, Jaroslav
 
-5.1. Create proper request for server to process 
-5.2. Send request to the server to interact with battle environment 
-5.3. Process the request on the server side
-5.4. Create a response on the server
-5.5. Send the response to the appropriate players
-5.6. Make changes on the screen according to response on the client side  
+5.1. Create proper request for server to process <br>
+5.2. Send request to the server to interact with battle environment <br>
+5.3. Process the request on the server side<br>
+5.4. Create a response on the server<br>
+5.5. Send the response to the appropriate players<br>
+5.6. Make changes on the screen according to response on the client side<br>  
 
 ## Deadline
 All tasks are equally evaluated and must be done till Wednesday 7th of March 2018 
 
 ## Raport
-- Veronika
-has spent time learning about libGDX UI utilities (scene2d.ui)
-has made a prototype of menu screen
+### Veronika<br>
+has spent time learning about libGDX UI utilities (scene2d.ui)<br>
+has made a prototype of menu screen<br>
 
-- Artur
-has spent time learning about libGDX framework and Kryonet network framework
-has started writing code that connects two players
+### Artur<br>
+has spent time learning about libGDX framework and Kryonet network framework<br>
+has started writing code that connects two players<br>
 
-- Jaroslav
-has implemented the early version of battle screen using libGDX, as well as spawning characters on the screen
+###  Jaroslav<br>
+has implemented the early version of battle screen using libGDX, as well as spawning characters on the screen<br>
 
 ## Overview
 We have setup Git repository for our project, prototyped the menu screen and the battle screen,
