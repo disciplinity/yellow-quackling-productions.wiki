@@ -7,26 +7,26 @@
 5. As a user, I want my characters to interact with other characters on the screen (heal, damage) 
 
 ## Tasks
-- Veronika
+#### Veronika
 
 1.1. Create buttons with graphical editors <br>
 1.2. Create main menu class and set up the buttons <br>
 1.3. Make the buttons functional<br>
 
-- Artur
+#### Artur
 
 2.1. Make several buttons to choose different character setups for the battle<br>
 2.2. Send through the Network opponent's setup<br>
 2.3. Create virtual rooms for each player pair<br>
 
-- Jaroslav
+#### Jaroslav
 
 3.1. Draw my and opponent predefined setup on the battle screen<br>
 3.2. Draw the UI bar <br>
 
 4.1. Add click-listeners to the characters on the screen, displaying stats (for both) and skills (only for friendly characters) <br>
 
-- Artur, Jaroslav
+#### Artur, Jaroslav
 
 5.1. Create proper request for server to process <br>
 5.2. Send request to the server to interact with battle environment <br>
@@ -39,15 +39,15 @@
 All tasks are equally evaluated and must be done till Wednesday 7th of March 2018 
 
 ## Raport
-### Veronika<br>
+- Veronika<br>
 has spent time learning about libGDX UI utilities (scene2d.ui)<br>
 has made a prototype of menu screen<br>
 
-### Artur<br>
+- Artur<br>
 has spent time learning about libGDX framework and Kryonet network framework<br>
 has started writing code that connects two players<br>
 
-###  Jaroslav<br>
+- Jaroslav<br>
 has implemented the early version of battle screen using libGDX, as well as spawning characters on the screen<br>
 
 ## Overview
