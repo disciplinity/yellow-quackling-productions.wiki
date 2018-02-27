@@ -1,3 +1,4 @@
+***
 ## User stories:
 1.  As a user, I want to see main menu with start/play and exit buttons 
 2. As a user, I want to see a lobby screen where I can choose characters for the battle as well as button to find an opponent
@@ -8,7 +9,7 @@
 ## Tasks
 - Veronika
 
-1.1. Create buttons with graphical editors
+1.1. Create buttons with graphical editors <br>
 1.2. Create main menu class and set up the buttons
 1.3. Make the buttons functional
 
