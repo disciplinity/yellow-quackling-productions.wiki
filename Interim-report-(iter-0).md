@@ -1,4 +1,4 @@
-##User stories:
+## User stories:
 1.  As a user, I want to see main menu with start/play and exit buttons 
 2. As a user, I want to see a lobby screen where I can choose characters for the battle as well as button to find an opponent
 3. As a user, in the battle screen I want to see my and opponent characters as well as UI bar on the bottom
