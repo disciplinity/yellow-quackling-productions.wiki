@@ -7,22 +7,26 @@
 
 ## Tasks
 - Veronika
+
 1.1. Create buttons with graphical editors
 1.2. Create main menu class and set up the buttons
 1.3. Make the buttons functional
 
 - Artur
+
 2.1. Make several buttons to choose different character setups for the battle
 2.2. Send through the Network opponent's setup
 2.3. Create virtual rooms for each player pair
 
 - Jaroslav
+
 3.1. Draw my and opponent predefined setup on the battle screen
 3.2. Draw the UI bar 
 
 4.1. Add click-listeners to the characters on the screen, displaying stats (for both) and skills (only for friendly characters) 
 
 - Artur, Jaroslav
+
 5.1. Create proper request for server to process 
 5.2. Send request to the server to interact with battle environment 
 5.3. Process the request on the server side
