@@ -1,9 +1,3 @@
-database -> hibernate -> config file -> fetch user from database by account id
-in-combat item system -> item slots -> items
-game logic on the server side -> can send action requests in combat and receive responses from server
-
-
-
 ***
 ## User stories:
 1. As a user, in combat, I want to see the items of currently chosen character.
