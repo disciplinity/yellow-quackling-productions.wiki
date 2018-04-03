@@ -36,7 +36,7 @@
 5.6. Make changes on the screen according to response on the client side<br>  
 
 ## Deadline
-All tasks are equally evaluated and must be done till Wednesday 7th of March 2018 
+The tasks that we've chosen for this iteration have been all given value of 3 (on a scale from 1- 10) and must be done till Wednesday 7th of March 2018 
 
 ## Raport
 - Veronika<br>
