@@ -1,13 +1,13 @@
 ***
 ## User stories:
-1. As a user, in combat, I want to see the items of currently chosen character.
-2. As a user, when I hover over the item, I want to see its name and the stats that it gives.
-3. As a user, I want to be able to register an accout that will be saved in a database.
-4. As a user, I want my character and everything regarding it to be saved in a database.
-5. As a user, I want to authorize and receive my personal user data from a database which I will use to play the game.
-6. As a user, I want my characters to interact with other characters on the screen (heal, damage) 
-7. As a user, I want to be a ballet dancer, but nobody cares, because nobody will read this user story.
-8. As a user, I want my actions to be processed on the server side.
+* As a user, in combat, I want to see the items of currently chosen character.
+* As a user, when I hover over the item, I want to see its name and the stats that it gives.
+* As a user, I want to be able to register an accout that will be saved in a database.
+* As a user, I want my character and everything regarding it to be saved in a database.
+* As a user, I want to authorize and receive my personal user data from a database which I will use to play the game.
+* As a user, I want my characters to interact with other characters on the screen (heal, damage) 
+* As a user, I want to be a ballet dancer, but nobody cares, because nobody will read this user story.
+* As a user, I want my actions to be processed on the server side.
 
 ## Tasks
 #### Veronika
