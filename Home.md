@@ -8,4 +8,4 @@ Each player should create an account to play.<br>
 Registration form is realized in separate web application based in Spring MVC. 
 <br>Are you ready to join the elite? If so, go to this [link](https://github.com/zamakhovav/YellowQuacklingProductionWeb).
 <br>
-![Registration form](https://ibb.co/gijr6x)
+![Registration form](https://image.ibb.co/cEPr6x/Screen_Shot_2018_04_25_at_2_57_57_PM.png)
