@@ -1,6 +1,6 @@
 # Network Risks
 - Not secured connection protocol. Data transferred could be intercepted by man in the middle. 
- * * * * When user authorizes his/her credentials could be intercepted
+* * When user authorizes his/her credentials could be intercepted
 * * When user sends gameplay data it could be caught and modified
 
 # Database
