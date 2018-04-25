@@ -22,7 +22,9 @@ Registration form is realized in separate web application based in Spring MVC.
 * As a user, I can see my characters interact with other characters on the screen (heal, damage)
 
 ## Build With
-
+* [LibGdx](https://libgdx.badlogicgames.com) - game-development application framework
+* [Hibernate](http://hibernate.org) - A library providing Object/Relational Mapping (ORM) support to applications, libraries and frameworks.
+* [Gradle](https://gradle.org) - Dependency Management
 * [Spring MVC](https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html) - The web framework used
 * [Maven](https://maven.apache.org/) - Dependency Management
 
