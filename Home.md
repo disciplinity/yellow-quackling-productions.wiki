@@ -11,7 +11,7 @@ Registration form is realized in separate web application based in Spring MVC.
 <br>
 ![Registration form](https://image.ibb.co/cEPr6x/Screen_Shot_2018_04_25_at_2_57_57_PM.png)
 
-## As a user, you can see
+## User story
 * As a user, I am able to register an accout that will be saved in a database.
 * As a user, I can authorize and receive my personal user data from a database which I will use to play the game.
 * As a user, I can see main menu with start/play and exit buttons
