@@ -4,4 +4,4 @@ Yellow Quackling production is a multiplayer online battle arena video game base
 In all game modes, players control characters called 'warrior', chosen or assigned every match, who each have a set of unique abilities. Warriors begin every match and then gain experience over the course of the match to achieve a victory. Gaining warrior victory in matches allows players to unlock their champion's special abilities and augment them in a number of ways unique to each character.
 
 Each player should create an account to play. Registration form is realized in separate web application based in Spring MVC. 
-Are you ready to join the elite? If so, go to this [link](https://github.com/zamakhovav/YellowQuacklingProductionWeb).
+<br>Are you ready to join the elite? If so, go to this [link](https://github.com/zamakhovav/YellowQuacklingProductionWeb).
