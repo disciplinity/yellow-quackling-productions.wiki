@@ -25,3 +25,30 @@ Hooray, PC gaming ain't dead. 58% of answerers still prefer PC as their favorite
 I bet that If I'd make this questionnaire back in middle school, I'd be shocked to see such results. So many people barely play video games. I guess it's true what they say about maturing - you just grow out of it(?).
 
 
+![](https://i.gyazo.com/d9a50a4e3216ebc8bab53e6ff4924c4a.png)
+
+Strategy games along side with roleplaying games seem to be the most popular out of all.
+
+![](https://i.gyazo.com/b6e05e0bdfacb69ec9764dba8b3505f8.png)
+
+We have shared the Jar file to our game/server with many of our friends, and here is the result! 45 people have actually bothered to try our game out.
+
+
+![](https://i.gyazo.com/e65c9519e5a38fbe01a30435b6e945bd.png)
+
+Most people seem to be content with the choice of our art style. Some have answered that they fuc*ing hated it. Fair enough, to each its own.
+
+![](https://i.gyazo.com/508f9ea922ebaf5cbb0d6b31b903020a.png)
+
+That - we are very glad to hear! =) We have a potential, it seems.
+
+
+![](https://i.gyazo.com/6a27a2fce08a1c486ff2945b83749f67.png)
+
+79.5% would recommend the game to their friends. Hey, that's something, isn't it?
+
+
+![](https://i.gyazo.com/a11f6adb349f92312dd1410ba7c9d528.png)
+
+There we can see some extra, mostly random, answers, that people have written to us.
+
